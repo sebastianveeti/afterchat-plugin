@@ -21,6 +21,14 @@ gemini extensions install https://github.com/sebastianveeti/afterchat-plugin
 
 Then run `/mcp auth afterchat` and sign in the same way.
 
+In Antigravity, the CLI or the app:
+
+```
+agy plugin install https://github.com/sebastianveeti/afterchat-plugin
+```
+
+Then sign in to Afterchat in the browser when it asks, the same way.
+
 ## Skills
 
 Claude uses these by itself when a task fits, or you run them by name:

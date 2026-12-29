@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "afterchat",
+  "displayName": "Afterchat",
+  "version": "1.0.0",
+  "description": "Work your Afterchat support inbox and knowledge vault: answer customers from the code, keep every answer, and build what customers ask for.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Answer the support chats waiting on me, checking the code for the technical ones",
+    "Which questions couldn't our support chat answer? Answer them from the code",
+    "What are customers asking us to build the most?"
+  ],
+  "author": {
+    "name": "Afterchat",
+    "url": "https://afterchat.chat"
+  },
+  "homepage": "https://afterchat.chat/customer-support-mcp",
+  "repository": "https://github.com/sebastianveeti/afterchat-plugin",
+  "license": "MIT",
+  "keywords": ["customer support", "support inbox", "knowledge base", "mcp", "feature requests"]
+}
