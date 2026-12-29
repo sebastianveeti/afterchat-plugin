@@ -29,6 +29,12 @@ agy plugin install https://github.com/sebastianveeti/afterchat-plugin
 
 Then sign in to Afterchat in the browser when it asks, the same way.
 
+In Kiro:
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=afterchat&config=%7B%22url%22%3A%22https%3A%2F%2Fafterchat.chat%2Fmcp%22%7D)
+
+Then sign in to Afterchat in the browser when Kiro asks.
+
 ## Skills
 
 Claude uses these by itself when a task fits, or you run them by name:
@@ -47,6 +53,10 @@ Claude uses these by itself when a task fits, or you run them by name:
 ## What it runs and sends
 
 The plugin runs no code on your computer. It is a set of instructions and one connection: Afterchat's MCP server at https://afterchat.chat/mcp, which you sign in to. What Claude reads and writes goes between Claude and your Afterchat workspace, as the person who signed in. Replies to customers wait for a person's approval unless a workspace owner lets them go out at once, and everything Claude changes is in the workspace's log with an undo. Privacy policy: https://afterchat.chat/privacy
+
+## Support
+
+Ask in the chat on https://afterchat.chat, or email hello@afterchat.chat.
 
 ## License
 
