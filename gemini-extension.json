@@ -1,0 +1,10 @@
+{
+  "name": "afterchat",
+  "version": "1.0.0",
+  "description": "Work your Afterchat support inbox and knowledge vault from your coding agent: answer customers from the code, keep every answer, and build what customers ask for.",
+  "mcpServers": {
+    "afterchat": {
+      "httpUrl": "https://afterchat.chat/mcp"
+    }
+  }
+}

@@ -13,6 +13,14 @@ In Claude Code:
 
 Then run `/mcp`, choose afterchat and sign in. Signing in makes an Afterchat account if you don't have one, and you pick the workspace and untick anything Claude should not do. Afterchat is free while in early access.
 
+In Gemini CLI:
+
+```
+gemini extensions install https://github.com/sebastianveeti/afterchat-plugin
+```
+
+Then run `/mcp auth afterchat` and sign in the same way.
+
 ## Skills
 
 Claude uses these by itself when a task fits, or you run them by name:
