@@ -1,5 +1,7 @@
 # Afterchat for Claude
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sebastianveeti-afterchat-plugin-bc27ea96/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sebastianveeti-afterchat-plugin-bc27ea96)
+
 Afterchat is a customer support chat for software teams: the chat on your site, the inbox behind it, and a knowledge vault the chat answers from. This plugin connects Claude to your Afterchat workspace and adds skills for the work around it: answering the inbox, filling what the vault couldn't answer, keeping the vault in shape, and building what customers ask for.
 
 ## Install
