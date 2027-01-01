@@ -35,6 +35,10 @@ In Kiro:
 
 Then sign in to Afterchat in the browser when Kiro asks.
 
+## First thing to ask
+
+Once you're signed in, ask: "Set up Afterchat for my product." Your agent reads your site and docs into the vault the chat answers from, and adds the chat to your site if it can edit the site's code.
+
 ## Skills
 
 Claude uses these by itself when a task fits, or you run them by name:
